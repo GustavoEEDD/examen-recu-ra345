@@ -15,7 +15,7 @@ services:
       - postgres_data:/var/lib/postgresql/data
 
   app:
-    image: ghcr.io/${REPO_LOWER}:latest
+    image: ghcr.io/gustavoeedd/examen-recu-ra345:7ece17fbb2430133caf3912a230ecc564a9d802e
     container_name: app_gdr
     restart: always
     ports:
